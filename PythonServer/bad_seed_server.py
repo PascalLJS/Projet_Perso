@@ -5,7 +5,7 @@ from collections import defaultdict
 BASE      = os.path.dirname(os.path.abspath(__file__))
 PORT_BASE = int(os.environ.get("BADSEED_PORT_BASE", "1337"))
 BIND      = os.environ.get("BADSEED_BIND", "0.0.0.0")
-LEVELS    = {PORT_BASE + i: os.path.join(BASE, "levels", f"level{i+1}.py") for i in range(5)}
+LEVELS    = {PORT_BASE + i: os.path.join(BASE, "levels", f"level{i+1}.py") for i in range(4)}
 
 MAX_LEN, TIMEOUT, MAX_CONC, MAX_PER_IP = 256, 5, 20, 5
 per_ip = defaultdict(int)
@@ -31,13 +31,13 @@ def make_handler(script):
                     stderr=asyncio.subprocess.DEVNULL, cwd=BASE)
                 try:
                     data, _ = await asyncio.wait_for(proc.communicate(), timeout=TIMEOUT)
-                    out = data[:4096] or b"no\n"
+                    out = data[:4096] or b"timeout\n"
                 except asyncio.TimeoutError:
                     proc.kill()
             writer.write(out)
             await writer.drain()
         except Exception:
-            try: writer.write(b"no\n")
+            try: writer.write(b"error\n")
             except Exception: pass
         finally:
             per_ip[ip] -= 1
@@ -49,4 +49,4 @@ async def main():
                for p, s in LEVELS.items()]
     await asyncio.gather(*(s.serve_forever() for s in servers))
 
-asyncio.run(main())v
+asyncio.run(main())

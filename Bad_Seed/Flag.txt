@@ -1,0 +1,17 @@
+Level 1:
+
+Flag{47DGI-WFP3Z-IMLSJ}
+
+Level 2:
+
+Flag{JJLUU-19ZSK-OOO2X}
+
+Level 3:
+
+Flag{ZNM6P-UWB3T-RVSQE}
+
+Level 4:
+
+Flag{2TUY4-V8R3P-9CPYM}
+
+
