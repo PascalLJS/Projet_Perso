@@ -1,8 +1,10 @@
 Level 1
 
-The old arcade machine at the corner shop has paid out the same way since the day it was plugged in.
-The owner swears every game is a surprise, but the regulars say they've seen it all before. 
+The old arcade machine at the corner shop has paid out the exact same way since the day it was plugged in. 
+The owner swears every game is a surprise, but the regulars know better: unplug it, plug it back in, and it replays the same rolls in the same order, every single time. 
 It shows you nine rolls, and the tenth is yours to name.
+
+Usage: netcat to connect to <IP> port 1337
 
 PS: random as been generated with python using 32 bits long random number
 
@@ -12,13 +14,17 @@ The new ticket machine at the station gives different numbers every time someone
 Still, the cleaner has noticed that it feels oddly familiar, as if the changes follow a rhythm. 
 You grabbed nine numbers from it, and the next one is the one you need.
 
+Use netcat to connect to <IP> port 1338
+
 PS: random as been generated with python using 32 bits long random number
 
 Level 3
 
 The village's winter lottery is drawn by a machine that the organiser set up himself, just for the occasion. 
-The secret is a WORD in its rightful human order was chosen to fit the season event (all lower case), and he's proud that nobody could ever guess it. 
+The secret is 4 words that change every 5 seconds, in its rightful human order was chosen to fit the season event (all lower case), and he's proud that nobody could ever guess it. 
 It gave you nine numbers, and the tenth is the prize.
+
+Use netcat to connect to <IP> port 1339
 
 PS: random as been generated with python using 32 bits long random number
 
@@ -27,3 +33,5 @@ Level 4
 A small game studio wrote its new slot machine in C and trusted the standard rand() from glibc, the C library on Linux, to pick the results. 
 The developers saw nothing wrong with it, because the numbers looked random to everyone who tested it. 
 You were at the arcade and wrote down the first 40 spins, and the 41st is the jackpot.
+
+Use netcat to connect to <IP> port 1340
