@@ -8,6 +8,8 @@ Usage: netcat to connect to <IP> port 1337
 
 PS: random as been generated with python using 32 bits long random number
 
+
+
 Level 2
 
 The new ticket machine at the station gives different numbers every time someone uses it. 
@@ -17,6 +19,8 @@ You grabbed nine numbers from it, and the next one is the one you need.
 Use netcat to connect to <IP> port 1338
 
 PS: random as been generated with python using 32 bits long random number
+
+
 
 Level 3
 
@@ -28,6 +32,8 @@ Use netcat to connect to <IP> port 1339
 
 PS: random as been generated with python using 32 bits long random number
 
+
+
 Level 4
 
 A small game studio wrote its new slot machine in C and trusted the standard rand() from glibc, the C library on Linux, to pick the results. 
@@ -35,3 +41,13 @@ The developers saw nothing wrong with it, because the numbers looked random to e
 You were at the arcade and wrote down the first 40 spins, and the 41st is the jackpot.
 
 Use netcat to connect to <IP> port 1340
+
+
+Level 5 
+
+The arcade's security team did not enjoy watching the jackpot disappear. 
+They have your ticket from the slot machine and they don't believe in luck: nobody wins by chance after writing down 40 spins. 
+The manager is willing to drop the matter if you can prove how you did it. 
+Tell them the number the glibc rand() was started from the day the machine was switched on.
+
+Use netcat to connect to <IP> port 1341
