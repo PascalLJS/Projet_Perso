@@ -1,0 +1,1 @@
+python3 server.py --cert cert/server.cert --key cert/server.key
